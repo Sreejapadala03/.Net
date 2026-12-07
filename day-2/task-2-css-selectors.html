@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors - Course Information</title>
+
+    <style>
+
+        /* 1. Universal Selector */
+        * {
+            font-family: Arial, sans-serif;
+        }
+
+        /* 2. Element Selector */
+        p {
+            color: darkblue;
+        }
+
+        /* 3. ID Selector */
+        #main-heading {
+            color: blue;
+            text-align: center;
+        }
+
+        /* 4. Class Selector */
+        .course {
+            background-color: lightyellow;
+            padding: 10px;
+        }
+
+        /* 5. Grouping Selector */
+        h1, h2 {
+            color: darkgreen;
+        }
+
+        /* 6. Descendant Selector */
+        div p {
+            font-style: italic;
+        }
+
+        /* 7. Child Selector */
+        div > p {
+            font-weight: bold;
+        }
+
+        /* 8. Adjacent Sibling Selector */
+        h2 + p {
+            color: red;
+        }
+
+        /* 9. General Sibling Selector */
+        h2 ~ p {
+            text-decoration: underline;
+        }
+
+        /* 10. Attribute Selector */
+        input[type="text"] {
+            background-color: lightyellow;
+            border: 2px solid orange;
+        }
+
+        /* 11. Pseudo-class Selectors */
+
+        button:hover {
+            background-color: green;
+            color: white;
+        }
+
+        input:focus {
+            background-color: lightblue;
+        }
+
+        li:first-child {
+            color: red;
+        }
+
+        li:last-child {
+            color: blue;
+        }
+
+        li:nth-child(2) {
+            background-color: lightgreen;
+        }
+
+        /* 12. Pseudo-elements */
+
+        .description::first-letter {
+            font-size: 30px;
+            color: red;
+        }
+
+        .description::first-line {
+            font-weight: bold;
+        }
+
+        .description::before {
+            content: "Course Details: ";
+            color: purple;
+        }
+
+        .description::after {
+            content: " (End of Description)";
+            color: green;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1 id="main-heading">Course Information</h1>
+
+    <hr>
+
+    <h2>About Our Courses</h2>
+
+    <div>
+        <p class="description">
+            We provide different courses for students.
+            These courses help students improve their technical skills.
+        </p>
+
+        <p>
+            Students can learn programming and web development.
+        </p>
+    </div>
+
+    <hr>
+
+    <h2>Available Courses</h2>
+
+    <div class="course">
+
+        <h3>Course List</h3>
+
+        <ul>
+            <li>HTML and CSS</li>
+            <li>Java Programming</li>
+            <li>Python Programming</li>
+            <li>JavaScript</li>
+            <li>Database Management</li>
+        </ul>
+
+    </div>
+
+    <hr>
+
+    <h2>Student Details</h2>
+
+    <p>Enter your details below:</p>
+
+    <form>
+
+        <label>Student Name:</label><br>
+        <input type="text" placeholder="Enter your name">
+        <br><br>
+
+        <label>Email:</label><br>
+        <input type="email" placeholder="Enter your email">
+        <br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="text" placeholder="Enter phone number">
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+    <hr>
+
+    <h2>More Information</h2>
+
+    <p>Our courses are designed for beginners.</p>
+
+    <p>We provide practical training and projects.</p>
+
+    <p>Students can improve their career opportunities.</p>
+
+    <a href="https://www.w3schools.com/css/">
+        Learn More About CSS
+    </a>
+
+    <hr>
+
+    <h2>Thank You!</h2>
+
+</body>
+</html>
