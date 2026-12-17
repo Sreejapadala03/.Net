@@ -1,0 +1,53 @@
+
+<div class="details-page">
+
+  @if (student) {
+
+    <div class="details-card">
+
+      <img
+        [src]="student.profileImage"
+        [alt]="student.name"
+        class="profile-image"
+      >
+
+      <h1>{{ student.name }}</h1>
+
+      <p class="department">{{ student.department }} Department</p>
+
+      <div class="details-info">
+
+        <p><strong>Student ID:</strong> {{ student.id }}</p>
+
+        <p><strong>Roll Number:</strong> {{ student.rollNo }}</p>
+
+        <p><strong>Email:</strong> {{ student.email }}</p>
+
+        <p><strong>Phone:</strong> {{ student.phone }}</p>
+
+        <p><strong>Academic Year:</strong> {{ student.year }}</p>
+
+        <p><strong>Address:</strong> {{ student.address }}</p>
+
+        <p><strong>Skills:</strong> {{ student.skills.join(', ') }}</p>
+
+      </div>
+
+      <a routerLink="/students" class="back-btn">
+        ← Back to Students
+      </a>
+
+    </div>
+
+  } @else {
+
+    <h2>Student not found!</h2>
+
+    <a routerLink="/students" class="back-btn">
+      Back to Students
+    </a>
+
+  }
+
+</div>
+

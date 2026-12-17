@@ -1,0 +1,50 @@
+
+<div class="students-page">
+
+  <div class="page-heading">
+    <h1>Our Students</h1>
+    <p>Meet the talented students of our institution.</p>
+  </div>
+
+  <div class="filter-section">
+    <a routerLink="/students"
+       [class.active]="selectedDepartment === 'All'">
+       All Students
+    </a>
+
+    <a routerLink="/students"
+       [queryParams]="{department: 'CSE'}"
+       [class.active]="selectedDepartment === 'CSE'">
+       CSE
+    </a>
+
+    <a routerLink="/students"
+       [queryParams]="{department: 'ECE'}"
+       [class.active]="selectedDepartment === 'ECE'">
+       ECE
+    </a>
+
+    <a routerLink="/students"
+       [queryParams]="{department: 'IT'}"
+       [class.active]="selectedDepartment === 'IT'">
+       IT
+    </a>
+  </div>
+
+  <h3 class="result-heading">
+    {{ selectedDepartment === 'All' ? 'All Students' : selectedDepartment + ' Students' }}
+  </h3>
+
+  <div class="student-grid">
+
+    @for (student of filteredStudents; track student.id) {
+      <app-student-card [student]="student"></app-student-card>
+    }
+
+    @empty {
+      <p>No students found.</p>
+    }
+
+  </div>
+
+</div>
