@@ -1,0 +1,58 @@
+
+<div class="container">
+
+  <h2 class="text-primary mb-4">Welcome, Admin!</h2>
+
+  <div class="card shadow p-3 mb-4">
+    <h4>Total Employees: {{ totalEmployees }}</h4>
+  </div>
+
+  <div class="d-flex justify-content-between mb-3">
+    <h3>Employee List</h3>
+
+    <button class="btn btn-success" (click)="addEmployee()">
+      Add Employee
+    </button>
+  </div>
+
+  <div class="table-responsive">
+
+    <table class="table table-bordered table-striped table-hover">
+
+      <thead class="table-dark">
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Department</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let employee of employees">
+          <td>{{ employee.id }}</td>
+          <td>{{ employee.name }}</td>
+          <td>{{ employee.email }}</td>
+          <td>{{ employee.department }}</td>
+
+          <td>
+            <button class="btn btn-warning btn-sm me-2"
+              (click)="editEmployee(employee)">
+              Edit
+            </button>
+
+            <button class="btn btn-danger btn-sm"
+              (click)="deleteEmployee(employee.id)">
+              Delete
+            </button>
+          </td>
+        </tr>
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>
+
