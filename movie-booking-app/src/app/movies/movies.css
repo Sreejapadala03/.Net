@@ -1,0 +1,11 @@
+.container {
+  min-height: 500px;
+}
+
+h2 {
+  color: #212529;
+}
+
+.form-select {
+  padding: 10px;
+}

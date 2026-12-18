@@ -1,0 +1,139 @@
+
+<div class="card h-100 shadow-sm movie-card"
+     appMovieHighlight
+     [appTrendingMovie]="movie.rating">
+
+  <img
+    [src]="movie.poster"
+    class="card-img-top movie-poster"
+    [alt]="movie.name"
+    onerror="this.src='https://placehold.co/400x550?text=Movie+Poster'">
+
+  <div class="card-body">
+
+    <h5 class="card-title fw-bold">
+      {{ movie.name | uppercase }}
+    </h5>
+
+    <p class="text-muted mb-2">
+      {{ movie.language | lowercase }} |
+      {{ movie.genre | titlecase }}
+    </p>
+
+    <span
+      class="badge"
+      [ngClass]="{
+        'bg-success': movie.status === 'Now Showing',
+        'bg-warning text-dark': movie.status === 'Coming Soon',
+        'bg-danger': movie.status === 'Housefull'
+      }">
+      {{ movie.status }}
+    </span>
+
+    <p class="mt-3">
+      {{ movie.description | shortDescription:100 }}
+    </p>
+
+    <p>
+      <strong>Short Text:</strong>
+      {{ movie.description | slice:0:40 }}...
+    </p>
+
+    <p>
+      <strong>Release Date:</strong>
+      {{ movie.releaseDate | date:'dd-MM-yyyy' }}
+    </p>
+
+    <p>
+      <strong>Duration:</strong>
+      {{ movie.duration | number:'1.0-0' }} minutes
+    </p>
+
+    <p>
+      <strong>Ticket Price:</strong>
+      <span [ngStyle]="{
+        'color': movie.discount > 0 ? 'green' : 'red'
+      }">
+        {{ movie.ticketPrice | currency:'INR':'symbol':'1.0-0' }}
+      </span>
+    </p>
+
+    <p>
+      <strong>Discount:</strong>
+      {{ movie.discount / 100 | percent }}
+    </p>
+
+    <p>
+      <strong>Rating:</strong>
+      <span [ngStyle]="{
+        'color': movie.rating >= 8 ? 'green' :
+                 movie.rating >= 5 ? 'orange' : 'red'
+      }">
+        {{ movie.rating | number:'1.1-1' }}/10
+      </span>
+    </p>
+
+    <p>
+      <strong>Available Seats:</strong>
+      {{ movie.availableSeats }}
+    </p>
+
+    <div class="progress mb-3"
+         role="progressbar"
+         aria-label="Available seats"
+         [attr.aria-valuenow]="movie.availableSeats"
+         aria-valuemin="0"
+         [attr.aria-valuemax]="movie.totalSeats">
+
+      <div
+        class="progress-bar bg-success"
+        [style.width.%]="seatPercentage">
+
+        {{ seatPercentage | number:'1.0-0' }}%
+
+      </div>
+    </div>
+
+    <div [ngSwitch]="movie.status">
+
+      <div *ngSwitchCase="'Coming Soon'"
+           class="alert alert-warning py-2">
+        Releasing Soon
+      </div>
+
+      <div *ngSwitchCase="'Housefull'"
+           class="alert alert-danger py-2">
+        Tickets Unavailable
+      </div>
+
+    </div>
+
+    <div *ngIf="movie.availableSeats === 0"
+         class="text-danger fw-bold mb-2">
+      Sold Out
+    </div>
+
+    <div *ngIf="movie.status === 'Coming Soon'"
+         class="text-warning fw-bold mb-2">
+      Advance Booking Not Started
+    </div>
+
+    <button
+      *ngIf="movie.availableSeats > 0 && movie.status === 'Now Showing'"
+      class="btn btn-primary w-100"
+      (click)="bookTicket()">
+
+      Book Now
+
+    </button>
+
+    <details class="mt-3">
+      <summary class="text-primary">
+        View Movie Information (JSON)
+      </summary>
+
+      <pre class="bg-light p-2 mt-2">{{ movie | json }}</pre>
+    </details>
+
+  </div>
+</div>
