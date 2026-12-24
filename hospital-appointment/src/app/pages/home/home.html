@@ -1,0 +1,55 @@
+
+<div class="container py-5">
+  <div class="row align-items-center g-4">
+    <div class="col-lg-6">
+      <span class="badge bg-primary mb-3">Your Health, Our Priority</span>
+
+      <h1 class="display-5 fw-bold text-primary">
+        Welcome to {{ hospitalName }}
+      </h1>
+
+      <p class="lead text-secondary mt-3">
+        {{ description }}
+      </p>
+
+      <p>
+        Book appointments with experienced doctors across multiple
+        medical departments. Your journey to better health starts here.
+      </p>
+
+      <button class="btn btn-primary btn-lg mt-3"
+        (click)="bookAppointment()">
+        Book Appointment
+      </button>
+    </div>
+
+    <div class="col-lg-6">
+      <img [src]="hospitalImage"
+        alt="Modern hospital building"
+        class="img-fluid rounded-4 shadow">
+    </div>
+  </div>
+
+  <div class="row text-center g-4 mt-5">
+    <div class="col-md-4">
+      <div class="card border-0 shadow-sm p-4 h-100">
+        <h3 class="text-primary">Expert Doctors</h3>
+        <p>Experienced doctors for your healthcare needs.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card border-0 shadow-sm p-4 h-100">
+        <h3 class="text-primary">Easy Booking</h3>
+        <p>Book appointments easily through our website.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card border-0 shadow-sm p-4 h-100">
+        <h3 class="text-primary">Quality Care</h3>
+        <p>Patient-focused healthcare and support.</p>
+      </div>
+    </div>
+  </div>
+</div>

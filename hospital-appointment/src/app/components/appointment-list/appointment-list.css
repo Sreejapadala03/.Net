@@ -1,0 +1,9 @@
+
+.card {
+  border-radius: 12px;
+}
+
+.form-control,
+.form-select {
+  padding: 10px;
+}

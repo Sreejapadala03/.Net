@@ -1,0 +1,13 @@
+
+.navbar-brand {
+  font-size: 1.35rem;
+}
+
+.nav-link {
+  margin-left: 12px;
+}
+
+.nav-link.active {
+  font-weight: bold;
+  text-decoration: underline;
+}

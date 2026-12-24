@@ -1,0 +1,10 @@
+
+.summary-card {
+  border: none;
+  border-radius: 12px;
+}
+
+.summary-card h2 {
+  font-weight: bold;
+  margin-bottom: 0;
+}
