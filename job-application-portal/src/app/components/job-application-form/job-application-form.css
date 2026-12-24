@@ -1,0 +1,75 @@
+
+.form-heading h2 {
+  color: #172554;
+}
+
+.section-header {
+  background-color: #eaf1ff;
+  color: #173b79;
+  padding: 16px 20px;
+  border-bottom: 1px solid #dce6f7;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+}
+
+.card-body {
+  padding: 24px;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #344054;
+}
+
+.form-control,
+.form-select {
+  min-height: 43px;
+}
+
+textarea.form-control {
+  min-height: 85px;
+}
+
+.form-check-input,
+.form-check-label {
+  cursor: pointer;
+}
+
+.project-box {
+  background-color: #f8faff;
+  border: 1px solid #dce6f7;
+  border-radius: 10px;
+}
+
+.password-feedback {
+  line-height: 1.8;
+}
+
+.btn {
+  border-radius: 7px;
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+}
+
+.invalid-feedback {
+  display: block;
+}
+
+@media (max-width: 576px) {
+  .card-body {
+    padding: 16px;
+  }
+
+  .form-heading h2 {
+    font-size: 25px;
+  }
+
+  .section-header {
+    padding: 14px;
+  }
+}

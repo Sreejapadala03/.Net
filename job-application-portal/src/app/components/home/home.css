@@ -1,0 +1,22 @@
+
+.hero-section {
+  background: linear-gradient(135deg, #eef4ff, #f8faff);
+  padding-top: 90px !important;
+  padding-bottom: 90px !important;
+}
+
+.hero-section h1 {
+  color: #172554;
+}
+
+.hero-section p {
+  max-width: 700px;
+}
+
+.feature-card {
+  transition: transform 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}

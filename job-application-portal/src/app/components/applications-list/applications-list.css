@@ -1,0 +1,30 @@
+.container {
+  min-height: 75vh;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.empty-state {
+  background: #f8f9fa;
+  border-radius: 12px;
+}
+
+.table {
+  background: white;
+}
+
+.table th,
+.table td {
+  padding: 14px;
+  white-space: nowrap;
+}
+
+.badge {
+  font-weight: 500;
+}
+
+.btn {
+  border-radius: 6px;
+}
