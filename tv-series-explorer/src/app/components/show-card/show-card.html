@@ -1,0 +1,58 @@
+
+<div class="card show-card h-100 shadow-sm">
+
+  @if (show.image?.medium) {
+    <img
+      [src]="show.image.medium"
+      [alt]="show.name"
+      class="card-img-top show-image">
+  } @else {
+    <div class="no-image">
+      No Image Available
+    </div>
+  }
+
+  <div class="card-body d-flex flex-column">
+
+    <h5 class="card-title fw-bold">
+      {{ show.name }}
+    </h5>
+
+    <p class="mb-2">
+      <strong>Language:</strong>
+      {{ show.language || 'Not Available' }}
+    </p>
+
+    <p class="mb-2">
+      <strong>Genres:</strong>
+      {{ show.genres | genreFormat }}
+    </p>
+
+    <p class="mb-2">
+      <strong>Rating:</strong>
+      {{ show.rating?.average ?? null | ratingStatus }}
+      <span class="badge bg-success">
+        {{ show.rating?.average ?? 'N/A' }}
+      </span>
+    </p>
+
+    <p class="mb-2">
+      <strong>Runtime:</strong>
+      {{ show.runtime | runtimeFormat }}
+    </p>
+
+    <p class="mb-3">
+      <strong>Status:</strong>
+      <span class="badge bg-info text-dark">
+        {{ show.status | showStatus }}
+      </span>
+    </p>
+
+    <a
+      [routerLink]="['/shows', show.id]"
+      class="btn btn-primary mt-auto">
+      View Details
+    </a>
+
+  </div>
+</div>

@@ -1,0 +1,56 @@
+<div class="container py-5">
+
+  <h2 class="fw-bold mb-4">TV Show Episodes</h2>
+
+  @if (loading) {
+    <div class="text-center py-5">
+      <div class="spinner-border text-primary"></div>
+      <p>Loading episodes...</p>
+    </div>
+  }
+
+  @if (errorMessage) {
+    <div class="alert alert-danger">{{ errorMessage }}</div>
+  }
+
+  @if (!loading && !errorMessage && episodes.length === 0) {
+    <div class="alert alert-info">No episodes available.</div>
+  }
+
+  @if (!loading && episodes.length > 0) {
+    <div class="row g-4">
+      @for (episode of episodes; track episode.id) {
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm episode-card">
+
+            @if (episode.image?.medium) {
+              <img
+                [src]="episode.image.medium"
+                [alt]="episode.name"
+                class="card-img-top episode-image">
+            } @else {
+              <div class="no-image">No Image Available</div>
+            }
+
+            <div class="card-body">
+              <h5 class="fw-bold">{{ episode.name }}</h5>
+
+              <p><strong>Season:</strong> {{ episode.season }}</p>
+              <p><strong>Episode:</strong> {{ episode.number ?? 'Not Available' }}</p>
+              <p><strong>Air Date:</strong> {{ episode.airdate || 'Not Available' }}</p>
+              <p><strong>Runtime:</strong> {{ episode.runtime | runtimeFormat }}</p>
+
+              <div [innerHTML]="episode.summary || 'Description not available.'"></div>
+            </div>
+
+          </div>
+        </div>
+      }
+    </div>
+  }
+
+  <a [routerLink]="['/shows', showId]" class="btn btn-dark mt-4">
+    Back to Show Details
+  </a>
+
+</div>

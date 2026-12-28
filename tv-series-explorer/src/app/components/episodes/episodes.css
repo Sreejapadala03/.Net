@@ -1,0 +1,24 @@
+.episode-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.episode-card:hover {
+  transform: translateY(-5px);
+}
+
+.episode-image {
+  height: 200px;
+  object-fit: cover;
+}
+
+.no-image {
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e9ecef;
+  color: #6c757d;
+}

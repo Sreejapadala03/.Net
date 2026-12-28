@@ -1,0 +1,19 @@
+.show-poster {
+  max-height: 500px;
+  object-fit: contain;
+}
+
+.no-image {
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e9ecef;
+  color: #6c757d;
+  border-radius: 10px;
+}
+
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+}
