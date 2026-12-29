@@ -1,0 +1,15 @@
+D:\hcl\CSHARP\day-19\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\hcl\CSHARP\day-19\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.AssemblyInfoInputs.cache
+D:\hcl\CSHARP\day-19\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.AssemblyInfo.cs
+D:\hcl\CSHARP\day-19\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.csproj.CoreCompileInputs.cache
+D:\hcl\CSHARP\day-19\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.sourcelink.json
+D:\hcl\CSHARP\day-19\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.exe
+D:\hcl\CSHARP\day-19\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.deps.json
+D:\hcl\CSHARP\day-19\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.runtimeconfig.json
+D:\hcl\CSHARP\day-19\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.dll
+D:\hcl\CSHARP\day-19\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.pdb
+D:\hcl\CSHARP\day-19\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.dll
+D:\hcl\CSHARP\day-19\CourierManagementSystem\obj\Debug\net10.0\refint\CourierManagementSystem.dll
+D:\hcl\CSHARP\day-19\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.pdb
+D:\hcl\CSHARP\day-19\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.genruntimeconfig.cache
+D:\hcl\CSHARP\day-19\CourierManagementSystem\obj\Debug\net10.0\ref\CourierManagementSystem.dll

@@ -1,0 +1,9 @@
+
+namespace HttpResponseHandler.Exceptions;
+
+public class GatewayTimeoutException : ServerErrorException
+{
+    public GatewayTimeoutException(string url)
+        : base(504, "Gateway Timeout", url,
+            "Upstream server failed to respond within the time limit.") { }
+}
